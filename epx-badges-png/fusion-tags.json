@@ -163,7 +163,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/sdr-a.png",
       "isEnabled": true,
       "name": "SDR",
-      "pattern": "(?i)^(?!.*(?:(?:^|\\.)DV P[58](?=\\.|$)|(?:^|\\.)DV P7(?: FEL)?(?=\\.|$)|→P8\\.1(?=\\.|$)))(?!(?!.*→sdr(?=\\.|$|→|\\s)).*\\bhdr).*?\\bsdr\\b",
+      "pattern": "^(?:(?=.*(?:^|\\.)(?:DV(?: P\\d+(?: FEL)?)?|SDR)→SDR(?=\\.|$))|(?!.*(?:(?:^|\\.)DV(?=\\.| |$)|(?:^|\\.)HDR(?:10\\+?| VIVID)?(?=\\.|$)|(?:^|\\.)HLG(?=\\.|$)|(?:^|\\.)SDR→|dolby[\\s._-]*vision)).*?\\bsdr\\b|(?!.*(?:(?:^|\\.)DV(?=\\.| |$)|(?:^|\\.)HDR(?:10\\+?| VIVID)?(?=\\.|$)|(?:^|\\.)HLG(?=\\.|$)|(?:^|\\.)SDR→|dolby[\\s._-]*vision))(?=.*(?:^|\\.)(?:HW|SW|H265|H264|HEVC|AVC|AV1|VP9|MPEG4|MPEG2|PRORES|4K|2K|1080P|720P|\\d{3,4}P)(?=\\.|$)))",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
