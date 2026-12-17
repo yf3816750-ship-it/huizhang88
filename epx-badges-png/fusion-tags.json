@@ -137,7 +137,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/hdr10-c.png",
       "isEnabled": true,
       "name": "HDR10",
-      "pattern": "(?i)\\b(hdr10|hdr[\\s._-]*10)\\b(?![\\s._-]*(?:\\+|plus))",
+      "pattern": "(?i)^(?!.*(?:\\b(?:dolby[\\s._-]*vision|dovi|dbv|dv)\\b|profile[\\s:_ -]*0?[5-8]\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?[5-8]|(?:dbv|dv|dovi)p0?[5-8]\\b)).*?\\b(hdr10|hdr[\\s._-]*10)\\b(?![\\s._-]*(?:\\+|plus))",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -150,7 +150,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/hdr-c.png",
       "isEnabled": true,
       "name": "HDR",
-      "pattern": "(?i)\\bhdr\\b(?![\\s._-]*10)",
+      "pattern": "(?i)^(?!.*(?:\\bhdr10|hdr[\\s._-]*10|(?:\\b(?:dolby[\\s._-]*vision|dovi|dbv|dv)\\b|profile[\\s:_ -]*0?[5-8]\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?[5-8]|(?:dbv|dv|dovi)p0?[5-8]\\b))).*?\\bhdr\\b",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -267,7 +267,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/dolby-digital-f.png",
       "isEnabled": true,
       "name": "Dolby Digital",
-      "pattern": "(?i)\\b(dd[\\s._-]*[0-9][\\s._-]*[0-9]|dd|dolby[\\s._-]*digital|ac-?3)(?![\\s._-]*(?:plus|\\+|p)|[a-z])",
+      "pattern": "(?i)(?<!e-)\\b(dd[\\s._-]*[0-9][\\s._-]*[0-9]|dd|dolby[\\s._-]*digital|ac-?3)(?![\\s._-]*(?:plus|\\+|p)|[a-z])",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -332,7 +332,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/dbv-p5x.png",
       "isEnabled": true,
       "name": "Dolby Vision P5",
-      "pattern": "(?i)(?:profile|p)[\\s:_ -]*0?5(?:\\.0)?|(?:dvhe|dvh1|dva1|dvav)\\.0?5(?:\\.0)?|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?5|0?5)(?:\\.0)?|(?:dbv|dv|dovi)p0?5",
+      "pattern": "(?i)\\b(?:profile[\\s:_-]*0?5(?:\\.0)?|(?:dvhe|dvh1|dva1|dvav)\\.0?5(?:\\.0)?|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?5|0?5)(?:\\.0)?|(?:dbv|dv|dovi)p0?5)\\b",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -345,7 +345,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/dbv-p7y.png",
       "isEnabled": true,
       "name": "Dolby Vision P7",
-      "pattern": "(?i)(?:profile|p)[\\s:_ -]*0?7(?:\\.0|\\.6)?|(?:dvhe|dvh1|dva1|dvav)\\.0?7|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?7|0?7)|(?:dbv|dv|dovi)p0?7",
+      "pattern": "(?i)\\b(?:profile[\\s:_-]*0?7(?:\\.0|\\.6)?|(?:dvhe|dvh1|dva1|dvav)\\.0?7|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?7|0?7)|(?:dbv|dv|dovi)p0?7)\\b",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -358,7 +358,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/dbv-p8z.png",
       "isEnabled": true,
       "name": "Dolby Vision P8",
-      "pattern": "(?i)(?:profile|p)[\\s:_ -]*0?8(?:\\.1|\\.4|\\.0)?|(?:dvhe|dvh1|dva1|dvav)\\.0?8|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?8|0?8)|(?:dbv|dv|dovi)p0?8",
+      "pattern": "(?i)\\b(?:profile[\\s:_-]*0?8(?:\\.1|\\.4|\\.0)?|(?:dvhe|dvh1|dva1|dvav)\\.0?8|(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?8|0?8)|(?:dbv|dv|dovi)p0?8)\\b",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -397,7 +397,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/7.1c.png",
       "isEnabled": true,
       "name": "7.1 Audio",
-      "pattern": "[^0-9][7-8][ ._-][0-1](?![0-9])",
+      "pattern": "(?i)(?:ddp?(?:[\\s._-]*[0-9][\\s._-]*[0-9])?|dd\\+|aac|e-?ac-?3|ac-?3|truehd|dts(?:[\\s._-]*(?:x|hd(?:[\\s._-]*ma)?))?|flac|pcm|lpcm|opus|atmos|dolby[\\s._-]*digital(?:[\\s._-]*plus)?)[\\s._:-]*[78][ ._-][01](?![0-9])",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#FFFFFF",
@@ -410,7 +410,7 @@
       "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/5.1-6.png",
       "isEnabled": true,
       "name": "5.1 Audio",
-      "pattern": "^(?=.*[^0-9]5[ ._-][01](?![0-9]))(?!.*[^0-9][7-8][ ._-][0-1](?![0-9]))",
+      "pattern": "(?i)(?:ddp?(?:[\\s._-]*[0-9][\\s._-]*[0-9])?|dd\\+|aac|e-?ac-?3|ac-?3|truehd|dts(?:[\\s._-]*(?:x|hd(?:[\\s._-]*ma)?))?|flac|pcm|lpcm|opus|atmos|dolby[\\s._-]*digital(?:[\\s._-]*plus)?)[\\s._:-]*[56][ ._-][01](?![0-9])",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#FFFFFF",
@@ -513,32 +513,3 @@
       "name": "Audio Tech"
     },
     {
-      "borderColor": "#00000000",
-      "color": "#00000000",
-      "id": "dv-profile",
-      "isExpanded": true,
-      "name": "Profile"
-    },
-    {
-      "borderColor": "#00000000",
-      "color": "#00000000",
-      "id": "bit-depth",
-      "isExpanded": true,
-      "name": "Bit Depth"
-    },
-    {
-      "borderColor": "#00000000",
-      "color": "#FFD700",
-      "id": "gc",
-      "isExpanded": true,
-      "name": "Channels"
-    },
-    {
-      "borderColor": "#00000000",
-      "color": "#00000000",
-      "id": "fps",
-      "isExpanded": true,
-      "name": "Frame Rate"
-    }
-  ]
-}
