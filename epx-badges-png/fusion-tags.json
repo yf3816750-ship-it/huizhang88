@@ -443,6 +443,19 @@
       "type": "filter"
     },
     {
+      "groupId": "fps",
+      "id": "custom_fps_50",
+      "imageURL": "https://cdn.jsdelivr.net/gh/yf3816750-ship-it/huizhang88@main/epx-badges-png/badges/50fps1.png",
+      "isEnabled": true,
+      "name": "50 FPS",
+      "pattern": "(?i)\\b50(?:\\.0+)?[\\s._-]*fps\\b|\\b50\\.0{1,3}\\b|\\b50p\\b|\\b(?:4k|2160p?|1080p?|720p?)[\\s._-]*50(?:p|fps)?\\b",
+      "borderColor": "#00000000",
+      "tagColor": "#00000000",
+      "tagStyle": "filled",
+      "textColor": "#00000000",
+      "type": "filter"
+    },
+    {
       "borderColor": "#00000000",
       "groupId": "fps",
       "id": "custom_fps_25",
