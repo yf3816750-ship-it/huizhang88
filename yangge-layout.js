@@ -1,7 +1,7 @@
 // 阳哥布局：暂停左下、按钮一排、时间分两端（基于映匣 Standard 改）
 export const name = "阳哥布局";
 export const author = "AllexY";
-export const version = "1";
+export const version = "2";
 
 const look = {
   glass: {
@@ -79,8 +79,8 @@ export default ({ player }) => {
       ReplayBar(), HStack({ spacing: gap.rows }, transport(names), choices()).hidesWhileScrubbing());
     controls = ViewThatFits(row(true), row(false));
   } else {
-    const row = names => HStack({ spacing: gap.rows }, LiveBadge().size(look.liveBadge).color(color.live), Spacer(), transport(names), choices());
-    controls = ZStack({ align: "top" }, bar, ViewThatFits(row(true), row(false)).height(rowHeight).hidesWhileScrubbing());
+    const row = names => HStack({ spacing: gap.rows }, LiveBadge().size(look.liveBadge).color(color.live), transport(names), Spacer(), choices());
+    controls = VStack({ spacing: gap.rows }, bar, ViewThatFits(row(true), row(false)).height(rowHeight).hidesWhileScrubbing());
   }
 
   const badges = Tags({ look: look.badges.look, show: look.badges.show }).size(look.badges.size);
